@@ -1,1 +1,52 @@
-# 3-column-preview-card-component-solution
+## Table of contents
+
+- [Links](#links)
+- [Built with](#built-with)
+- [What I learned](#what-i-learned)
+- [Continued development](#continued-development)
+- [Useful resources](#useful-resources)
+- [Author](#author)
+- [Acknowledgments](#acknowledgments)
+
+### Links
+
+- Solution URL:
+
+### Built with
+
+- Semantic HTML5 markup
+- CSS custom properties
+- Flexbox
+- position
+
+### What I learned
+
+in this project i used some CSS properties to help for responsive font size, such as @media
+
+To see how you can add code snippets, see below:
+
+section > .card.three {
+background-color: var(--card-3-background-color);
+border-radius: 0 10px 10px 0;
+}
+@media (max-width: 768px) {
+section > .card.three {
+border-radius: 0 0 10px 10px;
+}
+}
+
+### Continued development
+
+I want to learn more about responsive websites and how to use the pseudo-elements
+
+### Useful resources
+
+- [w3schools] https://www.w3schools.com/css/css3_mediaqueries.asp
+
+## Author
+
+- Frontend Mentor - [@shadymo2291](https://www.frontendmentor.io/profile/shadymo2291)
+
+## Acknowledgments
+
+I want to thank everyone who helped me to learn and to code, especially the Elzero Web School channel on YouTube

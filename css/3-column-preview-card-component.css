@@ -1,0 +1,136 @@
+body {
+    font-family: "Lexend Deca", sans-serif;
+    background-color: #f2f2f2ff;
+}
+* {
+    box-sizing: border-box;
+}
+:root {
+    --card-1-background-color: #e38826ff;
+    --card-2-background-color: #006970ff;
+    --card-3-background-color: #004241ff;
+    --p_color: #ffffffbf;
+    --main-text-color: #f2f2f2ff;
+    --p_Font_size: 15px;
+}
+/* main part start */
+main {
+    width: 700px;
+    margin: 50px auto;
+}
+main > h1 {
+    text-align: center;
+    -webkit-background-clip: text;
+    color: transparent;
+    background-image: linear-gradient(90deg ,
+                        var(--card-1-background-color), 
+                        var(--card-3-background-color), 
+                        var(--card-2-background-color));
+    padding: 20px 0;
+    text-transform: capitalize;
+    font-weight: 800;
+}
+@media (max-width: 768px) {
+    main {
+        width: 375px;
+        margin: 0 auto;
+    }
+    main > h1 {
+        font-size: 35px;
+        line-height: 1.4;
+    }
+}
+section {
+    display: flex;
+}
+@media (max-width: 768px) {
+    section {
+        flex-direction: column;
+        width: 300px;
+        margin: auto;
+    }
+}
+section > .card {
+    padding: 40px;
+    position: relative;
+}
+section > .card img {
+    width: 50px;
+}
+section > .card h2 {
+    margin: 20px 0;
+    color: var(--main-text-color);
+    font-family: "Big Shoulders", sans-serif;
+}
+section > .card p:first-of-type {
+    line-height: 1.7;
+    font-size: 13px;
+    color: var(--p_color);
+    margin-bottom: 60px;
+}
+section > .card p:last-of-type {
+    background-color: var(--main-text-color);
+    padding: 10px 25px;
+    width: fit-content;
+    border-radius: 30px;
+    font-size: 12px;
+    text-transform: capitalize;
+    border: 1px solid var(--main-text-color);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+section > .card.one p:last-of-type  {
+    color: var(--card-1-background-color);
+}
+section > .card.two p:last-of-type  {
+    color: var(--card-2-background-color);
+}
+section > .card.three p:last-of-type  {
+    color: var(--card-3-background-color);
+}
+section > .card p:last-of-type:hover {
+    background-color: transparent;
+    color: var(--main-text-color);
+}
+section > .card.one {
+    background-color: var(--card-1-background-color);
+    border-radius: 10px 0 0 10px;
+}
+section > .card.two {
+    background-color: var(--card-2-background-color);
+}
+section > .card.three {
+    background-color: var(--card-3-background-color);
+    border-radius: 0 10px 10px 0;
+}
+@media (max-width: 768px) {
+    section > .card.one {
+        border-radius: 10px 10px 0 0;
+    }
+    section > .card.three {
+        border-radius: 0 0 10px 10px;
+    }
+}
+footer {
+    padding-top: 20px;
+    z-index: 10;
+}
+footer P {
+    width: 60%;
+    text-align: center;
+    font-size: 13px;
+    margin: 0 auto;
+    -webkit-background-clip: text;
+    color: transparent;
+    background-image: linear-gradient(90deg ,
+                        var(--card-1-background-color), 
+                        var(--card-3-background-color), 
+                        var(--card-2-background-color));
+    line-height: 1.5;
+    padding-bottom: 10px;
+}
+footer span {
+    font-size: 12px;
+    cursor: pointer;
+    font-weight: 800;
+}
